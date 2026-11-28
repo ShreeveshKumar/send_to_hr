@@ -14,6 +14,7 @@ This bot automates the process of finding and applying for jobs via Telegram. It
    ```
 
 3. **Configure Environment:**
+
    Copy `.env.example` to `.env` and fill in the required values.
    ```bash
    cp .env.example .env
