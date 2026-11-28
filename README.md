@@ -13,6 +13,7 @@ This bot automates the process of finding and applying for jobs via Telegram. It
    poetry install
    ```
 
+
 3. **Configure Environment:**
 
    Copy `.env.example` to `.env` and fill in the required values.
